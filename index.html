@@ -1,0 +1,326 @@
+<!-- index.html -->
+
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>vinny's space 🌌</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>: <link rel="icon" href="favicon.png">
+
+<body>
+
+  <!-- LOADER -->
+  <div id="loader">
+
+    <div class="loader-content">
+      <h1>vinny's space 🌙</h1>
+      <p>loading midnight vibes...</p>
+    </div>
+
+  </div>
+
+  <!-- MUSIC -->
+  <audio autoplay loop id="bg-music">
+    <source src="https://files.catbox.moe/8tq2cy.mp3" type="audio/mpeg">
+  </audio>
+  <button onclick="toggleMusic()" id="music-btn">
+  pause music
+</button>
+
+  <!-- CURSOR -->
+  <div class="cursor"></div>
+
+  <!-- STARS -->
+  <div class="stars"></div>
+  <div class="twinkling"></div>
+
+  <!-- NAVBAR -->
+  <nav>
+
+    <h2>vinny 🌙</h2>
+
+    <div class="nav-links">
+      <a href="#about">about</a>
+      <a href="#music">music</a>
+      <a href="#gallery">gallery</a>
+      <a href="#quote">quotes</a>
+    </div>
+
+    <button id="theme-toggle">
+      🌙
+    </button>
+
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+
+    <div class="hero-content">
+
+      <h1>welcome to my universe ✨</h1>
+
+      <p>
+        stars, music, midnight thoughts and random memories.
+      </p>
+
+      <a href="#about" class="hero-btn">
+        explore more
+      </a>
+
+    </div>
+
+  </section>
+  <!-- TEMPPEL DI BAWAH HERO SECTION -->
+
+<section class="card mood-section">
+
+  <h2>current mood 🌙</h2>
+
+  <div class="mood-box">
+
+    <p>🎧 listening to chase atlantic</p>
+    <p>🌌 thinking about space again</p>
+    <p>☄️ surviving midnight thoughts</p>
+    <p>🕹️ probably playing games rn</p>
+
+  </div>
+
+</section>
+
+<!-- TEMPPEL DI ATAS FOOTER -->
+
+<section class="card update-section">
+
+  <h2>small reminder ✨</h2>
+
+  <p class="frieren-quote">
+    “memories are what make journeys eternal.”
+  </p>
+
+  <br>
+
+  <p>
+    last updated : may 2026
+  </p>
+
+</section>
+
+  <!-- ABOUT -->
+  <!-- GANTI ISI ABOUT ME YANG LAMA JADI INI -->
+
+<section class="card" id="about">
+
+  <h2>about me 🪐</h2>
+
+  <p>
+    Hai, aku vinny. aku suka langit, bulan, dan bintang.
+    paling suka suasana malem yang sepi sambil denger lagu atau main game.
+  </p>
+
+  <br>
+
+  <p>
+    aku suka genre sci-fi dan survival, jadi film favoritku
+    <strong>The Day After Tomorrow</strong>
+    sama
+    <strong>Moonfall</strong>.
+    aku juga suka horror psikologis, tapi kalau horror hantu malah takut sendiri :p
+  </p>
+
+  <br>
+
+  <p>
+    aku sering dengerin
+    <strong>Chase Atlantic</strong>,
+    lagu favoritku
+    <strong>Vibes</strong>
+    sama
+    <strong>Consume</strong>.
+  </p>
+
+  <br>
+
+  <p>
+    cita-citaku sebenernya pengen jadi arkeolog karena aku suka sejarah dan hal-hal kuno.
+    aku lebih suka suasana tenang daripada terlalu rame,
+    kadang juga lebih nyaman tenggelam di musik dan pikiran sendiri.
+  </p>
+
+</section>
+
+  <!-- MUSIC -->
+  <!-- GANTI SATU SECTION MUSIC YANG LAMA DENGAN INI -->
+
+<section class="card" id="music">
+
+  <h2>favorite songs 🎧</h2>
+
+  <br>
+
+  <!-- VIBES -->
+  <div class="song-box">
+
+    <h3>Vibes — Chase Atlantic</h3>
+
+    <iframe
+      style="border-radius:20px"
+      src="https://open.spotify.com/embed/track/1pA7csI9CkG4y4VbBjkMxC?si=MGCoP7tJTRSXgirTn8wTOQ"
+      width="100%"
+      height="152"
+      frameborder="0"
+      allowfullscreen=""
+      allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture">
+    </iframe>
+
+  </div>
+
+  <br><br>
+
+  <!-- ROXANNE -->
+  <div class="song-box">
+
+    <h3>Roxanne — Chase Atlantic</h3>
+
+    <iframe
+      style="border-radius:20px"
+      src="https://open.spotify.com/embed/track/7zRTw6GCjbxsNWZK37G87u?si=pp0xOfMOQ56EsAVizEPfVw"
+      width="100%"
+      height="152"
+      frameborder="0"
+      allowfullscreen=""
+      allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture">
+    </iframe>
+
+  </div>
+
+  <br><br>
+
+  <!-- CONSUME -->
+  <div class="song-box">
+
+    <h3>Consume — Chase Atlantic</h3>
+
+    <iframe
+      style="border-radius:20px"
+      src="https://open.spotify.com/embed/track/0X2bh8NVQ8svDQIn2AdCbW?si=94lZdklOS7md8hxZcONwOA"
+      width="100%"
+      height="152"
+      frameborder="0"
+      allowfullscreen=""
+      allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture">
+    </iframe>
+
+  </div>
+
+  <br><br>
+
+  <!-- MEDDLE ABOUT -->
+  <div class="song-box">
+
+    <h3>Meddle About — Chase Atlantic</h3>
+
+    <iframe
+      style="border-radius:20px"
+      src="https://open.spotify.com/embed/track/5fVl28RgREvxVtGSf9OsbK?si=SsIO6NntTdC-DowmGeuGQQ"
+      width="100%"
+      height="152"
+      frameborder="0"
+      allowfullscreen=""
+      allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture">
+    </iframe>
+
+  </div>
+
+</section>
+
+  <!-- GALLERY -->
+  <section class="card" id="gallery">
+
+    <h2>my gallery 📸</h2>
+
+    <div class="gallery">
+
+      <div class="photo-card">
+        <img src="https://cdn.phototourl.com/free/2026-05-20-ab103d3f-30f2-4997-94e4-0a922344fc3f.jpg"> 
+      </div>
+
+      <div class="photo-card">
+        <img src="https://cdn.phototourl.com/free/2026-05-20-e43c11d5-acc1-444f-86a5-6b46c7eb263f.jpg">
+      </div>
+
+      <div class="photo-card">
+        <img src="https://cdn.phototourl.com/free/2026-05-20-14e2c981-4c81-4cf9-b8cc-de3c2cf19ee0.jpg">
+      </div>
+
+      <div class="photo-card">
+        <img src="https://cdn.phototourl.com/free/2026-05-20-ab302c96-3804-44a1-afeb-bba2a3874fdc.jpg">
+      </div>
+
+      <div class="photo-card">
+        <img src="https://cdn.phototourl.com/free/2026-05-20-b6ae94ad-892b-4dfd-a282-dcc68dc317bd.jpg">
+      </div>
+
+      <div class="photo-card">
+        <img src="foto6.jpg">
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- QUOTES -->
+  <section class="card quote-section" id="quote">
+
+    <h2>late night quotes 🌌</h2>
+
+    <p id="quote-text">
+      “the moon understands what it means to be alone.”
+    </p>
+
+    <button onclick="changeQuote()">
+      new quote
+    </button>
+
+  </section>
+
+  <!-- CLOCK -->
+  <section class="card clock-card">
+
+    <h2>current time ⏳</h2>
+
+    <h1 id="clock"></h1>
+
+  </section>
+
+  <!-- SECRET -->
+  <section class="card secret">
+
+    <h2>secret message 👀</h2>
+
+    <button onclick="showSecret()">
+      open secret
+    </button>
+
+    <p id="secret-text"></p>
+
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    made with midnight thoughts ✨
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

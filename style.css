@@ -1,0 +1,862 @@
+/* ===== THE JOURNEY'S END: FRIEREN THEME ===== */
+
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap');
+
+:root{
+
+  --bg-dark-top:#0f1622;
+  --bg-dark-mid:#182538;
+  --bg-dark-bottom:#2d4159;
+
+  --frieren-silver:#e2e8f0;
+  --frieren-gold:#dfb76c;
+  --frieren-accent:#a5c4ec;
+  --frieren-red:#9e2a2b;
+
+  --glass-bg:rgba(24,37,56,0.55);
+  --glass-border:rgba(223,183,108,0.2);
+
+}
+
+/* ===== BODY ===== */
+
+body{
+
+  font-family:'Poppins',sans-serif;
+
+  background:
+  linear-gradient(
+    to bottom,
+    var(--bg-dark-top),
+    var(--bg-dark-mid),
+    var(--bg-dark-bottom)
+  );
+
+  color:var(--frieren-silver);
+
+  overflow-x:hidden;
+
+  transition:0.4s;
+
+}
+
+/* ===== TYPOGRAPHY ===== */
+
+h1,
+h2,
+h3,
+.brand{
+
+  font-family:'Cinzel',serif;
+
+  letter-spacing:2px;
+
+  color:#ffffff;
+
+  text-shadow:
+  0 0 10px rgba(165,196,236,0.3);
+
+}
+
+/* ===== LIGHT MODE ===== */
+
+body.light{
+
+  background:
+  linear-gradient(
+    to bottom,
+    #f4f6f9,
+    #e2e8f0
+  );
+
+  color:#2d3748;
+
+  --glass-bg:rgba(255,255,255,0.75);
+
+  --glass-border:
+  rgba(223,183,108,0.4);
+
+}
+
+body.light h1,
+body.light h2,
+body.light h3{
+
+  color:#1a202c;
+
+  text-shadow:none;
+
+}
+
+body.light .card{
+
+  background:var(--glass-bg);
+
+  color:#2d3748;
+
+  border:1px solid var(--glass-border);
+
+}
+
+body.light nav{
+
+  background:
+  rgba(255,255,255,0.7);
+
+}
+
+body.light .nav-links a{
+
+  color:#2d3748;
+
+}
+
+/* ===== LOADER ===== */
+
+#loader{
+
+  position:fixed;
+
+  width:100%;
+  height:100vh;
+
+  background:#0f1622;
+
+  display:flex;
+
+  justify-content:center;
+  align-items:center;
+
+  z-index:9999;
+
+  transition:1s ease-in-out;
+
+}
+
+.loader-content{
+
+  text-align:center;
+
+}
+
+.loader-content h1{
+
+  font-size:2.5rem;
+
+  color:var(--frieren-gold);
+
+  animation:pulse 2s infinite alternate;
+
+}
+
+@keyframes pulse{
+
+  0%{
+
+    opacity:0.5;
+
+    text-shadow:
+    0 0 10px var(--frieren-gold);
+
+  }
+
+  100%{
+
+    opacity:1;
+
+    text-shadow:
+    0 0 25px var(--frieren-gold),
+    0 0 50px var(--frieren-accent);
+
+  }
+
+}
+
+/* ===== BACKGROUND FX ===== */
+
+.stars,
+.twinkling{
+
+  position:fixed;
+
+  width:100%;
+  height:100%;
+
+  top:0;
+  left:0;
+
+  z-index:-2;
+
+}
+
+.stars{
+
+  background:
+  url("https://www.transparenttextures.com/patterns/stardust.png");
+
+  opacity:0.4;
+
+}
+
+.twinkling{
+
+  background:transparent;
+
+  background-image:
+  radial-gradient(circle,#a5c4ec 1px,transparent 1px);
+
+  background-size:50px 50px;
+
+  animation:moveMagical 100s linear infinite;
+
+  opacity:0.3;
+
+}
+
+@keyframes moveMagical{
+
+  from{
+
+    transform:
+    translateY(0)
+    rotate(0deg);
+
+  }
+
+  to{
+
+    transform:
+    translateY(-1000px)
+    rotate(360deg);
+
+  }
+
+}
+
+/* ===== NAVBAR ===== */
+
+nav{
+
+  position:fixed;
+
+  width:100%;
+
+  top:0;
+
+  display:flex;
+
+  justify-content:space-between;
+  align-items:center;
+
+  padding:20px 50px;
+
+  background:
+  rgba(15,22,34,0.6);
+
+  backdrop-filter:blur(12px);
+
+  z-index:999;
+
+  border-bottom:
+  1px solid var(--glass-border);
+
+}
+
+.nav-links{
+
+  display:flex;
+
+  gap:30px;
+
+}
+
+.nav-links a{
+
+  text-decoration:none;
+
+  color:var(--frieren-silver);
+
+  font-family:'Cinzel',serif;
+
+  font-size:0.9rem;
+
+  transition:0.3s;
+
+  position:relative;
+
+}
+
+.nav-links a::after{
+
+  content:'';
+
+  position:absolute;
+
+  width:0;
+  height:1px;
+
+  bottom:-5px;
+  left:0;
+
+  background-color:
+  var(--frieren-gold);
+
+  transition:0.3s;
+
+}
+
+.nav-links a:hover{
+
+  color:var(--frieren-gold);
+
+}
+
+.nav-links a:hover::after{
+
+  width:100%;
+
+}
+
+/* ===== BUTTON ===== */
+
+.hero-btn,
+.quote-section button,
+.secret button,
+.guestbook button,
+.diary-card button{
+
+  background:
+  linear-gradient(
+    135deg,
+    #dfb76c,
+    #bfa054
+  );
+
+  color:#0f1622;
+
+  font-family:'Cinzel',serif;
+
+  font-weight:700;
+
+  border:1px solid #fff;
+
+  border-radius:4px;
+
+  box-shadow:
+  0 4px 15px rgba(223,183,108,0.3);
+
+  cursor:pointer;
+
+  transition:0.3s ease;
+
+}
+
+.hero-btn:hover,
+.quote-section button:hover,
+.secret button:hover,
+.guestbook button:hover,
+.diary-card button:hover{
+
+  transform:translateY(-2px);
+
+  box-shadow:
+  0 6px 20px rgba(165,196,236,0.5);
+
+}
+
+#theme-toggle{
+
+  background:transparent;
+
+  color:var(--frieren-gold);
+
+  border:
+  1px solid var(--frieren-gold);
+
+  padding:10px 14px;
+
+  border-radius:50%;
+
+  cursor:pointer;
+
+}
+
+/* ===== HERO ===== */
+
+.hero{
+
+  height:100vh;
+
+  display:flex;
+
+  justify-content:center;
+  align-items:center;
+
+  text-align:center;
+
+  padding:20px;
+
+  position:relative;
+
+}
+
+.hero-content h1{
+
+  font-size:4.5rem;
+
+  margin-bottom:20px;
+
+}
+
+.hero-content p{
+
+  opacity:0.8;
+
+  font-size:1.1rem;
+
+  max-width:600px;
+
+  margin:
+  0 auto 35px auto;
+
+  line-height:1.8;
+
+  font-style:italic;
+
+}
+
+.hero-btn{
+
+  padding:15px 35px;
+
+  border-radius:30px;
+
+  text-decoration:none;
+
+}
+
+/* ===== CARD ===== */
+
+.card{
+
+  width:90%;
+  max-width:1000px;
+
+  margin:50px auto;
+
+  padding:40px;
+
+  border-radius:12px;
+
+  background:var(--glass-bg);
+
+  border:
+  1px solid var(--glass-border);
+
+  backdrop-filter:blur(10px);
+
+  box-shadow:
+  0 10px 40px rgba(0,0,0,0.3);
+
+  position:relative;
+
+  opacity:0;
+
+  transform:translateY(40px);
+
+  animation:fadeUp 1s forwards;
+
+}
+
+@keyframes fadeUp{
+
+  to{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+  }
+
+}
+
+.card::before{
+
+  content:'❖';
+
+  position:absolute;
+
+  top:10px;
+  left:15px;
+
+  color:var(--frieren-gold);
+
+  opacity:0.5;
+
+}
+
+.card h2{
+
+  border-bottom:
+  1px solid var(--glass-border);
+
+  padding-bottom:10px;
+
+  margin-bottom:25px;
+
+}
+
+/* ===== MUSIC ===== */
+
+#music{
+
+  display:grid;
+
+  grid-template-columns:
+  repeat(auto-fit,minmax(320px,1fr));
+
+  gap:25px;
+
+}
+
+#music h2{
+
+  grid-column:1/-1;
+
+}
+
+.song-box{
+
+  background:
+  rgba(255,255,255,0.05);
+
+  padding:15px;
+
+  border-radius:20px;
+
+}
+
+.song-box h3{
+
+  margin-bottom:12px;
+
+  font-size:1rem;
+
+  font-weight:500;
+
+  opacity:0.9;
+
+}
+
+.song-box iframe{
+
+  height:110px;
+
+}
+
+/* ===== GALLERY ===== */
+
+.gallery{
+
+  display:grid;
+
+  grid-template-columns:
+  repeat(auto-fit,minmax(240px,1fr));
+
+  gap:25px;
+
+}
+
+.photo-card{
+
+  overflow:hidden;
+
+  position:relative;
+
+  background:white;
+
+  padding:10px 10px 30px;
+
+  border-radius:10px;
+
+  transform:rotate(-2deg);
+
+  box-shadow:
+  0 10px 25px rgba(0,0,0,0.25);
+
+}
+
+.photo-card:nth-child(even){
+
+  transform:rotate(2deg);
+
+}
+
+.photo-card::after{
+
+  content:
+  "The Journey of Frieren ✦";
+
+  position:absolute;
+
+  bottom:-50px;
+  left:0;
+
+  width:100%;
+
+  padding:12px;
+
+  background:
+  linear-gradient(
+    to top,
+    rgba(15,22,34,0.9),
+    transparent
+  );
+
+  text-align:center;
+
+  font-family:'Cinzel',serif;
+
+  font-size:0.8rem;
+
+  color:var(--frieren-gold);
+
+  transition:0.4s;
+
+}
+
+.photo-card:hover::after{
+
+  bottom:0;
+
+}
+
+.photo-card img{
+
+  width:100%;
+  height:320px;
+
+  object-fit:cover;
+
+  transition:0.7s;
+
+}
+
+.photo-card img:hover{
+
+  transform:
+  scale(1.05)
+  rotate(1deg);
+
+}
+
+/* ===== MOOD ===== */
+
+.mood-box{
+
+  display:flex;
+
+  flex-direction:column;
+
+  gap:15px;
+
+}
+
+.mood-box p{
+
+  background:
+  rgba(255,255,255,0.06);
+
+  padding:15px;
+
+  border-radius:15px;
+
+  transition:0.3s;
+
+}
+
+.mood-box p:hover{
+
+  transform:translateX(10px);
+
+}
+
+/* ===== QUOTE ===== */
+
+.quote-section{
+
+  text-align:center;
+
+}
+
+.quote-section p{
+
+  margin-bottom:25px;
+
+  font-size:1.3rem;
+
+  line-height:1.8;
+
+  font-style:italic;
+
+}
+
+.frieren-quote{
+
+  font-size:1.2rem;
+
+  opacity:0.85;
+
+  font-style:italic;
+
+}
+
+/* ===== CLOCK ===== */
+
+.clock-card{
+
+  text-align:center;
+
+}
+
+.clock-card h1{
+
+  font-size:3.5rem;
+
+  color:var(--frieren-gold);
+
+}
+
+/* ===== TERMINAL ===== */
+
+.terminal{
+
+  background:
+  rgba(10,16,26,0.95);
+
+  padding:25px;
+
+  border-radius:8px;
+
+  font-family:'Courier New',monospace;
+
+  line-height:1.8;
+
+  color:var(--frieren-accent);
+
+  border:
+  1px solid var(--glass-border);
+
+}
+
+/* ===== MUSIC BUTTON ===== */
+
+#music-btn{
+
+  position:fixed;
+
+  bottom:20px;
+  right:20px;
+
+  padding:12px 18px;
+
+  border:none;
+
+  border-radius:30px;
+
+  background:
+  rgba(255,255,255,0.12);
+
+  color:white;
+
+  backdrop-filter:blur(10px);
+
+  cursor:pointer;
+
+  z-index:9999;
+
+  box-shadow:
+  0 0 15px rgba(180,210,255,0.35);
+
+}
+
+/* ===== CURSOR ===== */
+
+.cursor{
+
+  width:12px;
+  height:12px;
+
+  background-color:
+  var(--frieren-gold);
+
+  border:1px solid #fff;
+
+  border-radius:50%;
+
+  position:fixed;
+
+  pointer-events:none;
+
+  transform:
+  translate(-50%,-50%);
+
+  z-index:99999;
+
+  box-shadow:
+  0 0 10px var(--frieren-gold);
+
+}
+
+/* ===== FOOTER ===== */
+
+footer{
+
+  text-align:center;
+
+  padding:60px 20px;
+
+  opacity:0.6;
+
+  font-family:'Cinzel',serif;
+
+  border-top:
+  1px solid var(--glass-border);
+
+  margin-top:50px;
+
+}
+
+/* ===== SMOOTH SCROLL ===== */
+
+html{
+
+  scroll-behavior:smooth;
+
+}
+
+/* ===== RESPONSIVE ===== */
+
+@media(max-width:768px){
+
+  nav{
+
+    padding:15px 25px;
+
+  }
+
+  .hero-content h1{
+
+    font-size:2.8rem;
+
+  }
+
+  .card{
+
+    width:95%;
+
+    padding:25px;
+
+  }
+
+}
